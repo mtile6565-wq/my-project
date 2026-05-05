@@ -1,0 +1,225 @@
+body{
+font-family:Georgia,'Times New Roman';
+min-height:65vh;
+background-color:#acd9d4;
+color:#171338;
+line-height:1.6;
+}
+header,footer{
+background:linear-gradient(90deg,red,orange,yellow,green,blue,indigo,violet)!important;
+color:#fff!important;
+padding:20px 0;
+text-align:center;
+width:100%;
+margin:0;
+}
+.marquee-scroll{
+overflow:hidden;
+white-space:nowrap;
+}
+.marquee-scroll span{
+display:inline-block;
+animation:scroll-left 11s linear infinite;
+}
+@keyframes scroll-left{
+0%{transform:translateX(100%)}
+100%{transform:translateX(-100%)}
+}
+.container{
+width:88%;
+margin:auto;
+max-width:720px;
+background-color:#fff;
+padding:35px;
+border-radius:12px;
+}
+.rainbow-bg{
+background:linear-gradient(90deg,red,orange,yellow,green,blue,indigo,violet);
+width:75%;
+min-height:460px;
+margin:auto;
+border-radius:18px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+.btn{
+padding:1em 2em;
+border-radius:12px;
+margin:1em 0.3em;
+font-size:18px;
+cursor:pointer;
+transition:background 0.3s;
+font-family:inherit;
+color:#fff;
+display:inline-block;
+text-decoration:none;
+}
+.btn-login{background:#9c27b0; text-decoration: none;}
+.btn-about{background:#2196f3;text-decoration: none;}
+.btn-back{background:#ef6c00}
+.btn-logout{background:#d32f2f;float:left}
+.btn-view,.btn-delete{background:#388e3c;margin:0 0.25em}
+.btn:hover{opacity:.85}
+.navbar{
+display:flex;
+align-items:center;
+background:linear-gradient(90deg,#43a047,#8bc34a);
+border-radius:13px;
+margin-bottom:2em;
+min-height:55px;
+box-shadow:0 2px 10px #0002;
+}
+.navbar a,.navbar button{
+color:#fff;
+margin:0 1.1em;
+font-weight:bold;
+border-radius:8px;
+padding:0.6em 1.2em;
+font-size:16px;
+background:#3949ab;
+transition:background 0.3s;
+font-family:Georgia;
+text-decoration:none;
+}
+.navbar a:hover,.navbar button:hover{
+background:#e33687;
+color:#222;
+}
+.form-box{
+background:linear-gradient(135deg,#ff4d4d,#ffaa00,#eeff00,#33cc33,#00aaff,#aa55ff);
+border-radius:16px;
+padding:20px;
+margin:auto;
+width:600px;
+position:relative;
+}
+.form-box h2{
+text-align:center;
+margin:0.4em 0 1em 0;
+color:#111;
+}
+.form-box .instruction{
+text-align:center;
+color:#222;
+font-size:.8em;
+margin:0 0 1.4em 0;
+font-weight:bold;
+}
+input[type=text],input[type=password],input[type=date],input[type=number],select{
+width:68%;
+padding:0.8em;
+margin:1em 0;
+border-radius:7px;
+border:1px solid #bbb;
+font-size:17px;
+font-family:inherit;
+}
+.table-data{
+width:70%;
+border-collapse:collapse;
+margin:2em 0;
+}
+.table-data tr,.table-data td,.table-data th{
+border:1px solid #ccc;
+padding:0.7em;
+text-align:left;
+font-size:16px;
+font-family:inherit;
+}
+.table-data th{
+background:#93e287;
+color:#d320f3;
+}
+.top-bar{
+display:flex;
+justify-content:space-between;
+margin-bottom:15px;
+}
+.form-row{
+display:flex;
+align-items:center;
+margin-bottom:12px;
+}
+.form-row label{
+width:160px;
+font-weight:bold;
+}
+.form-row input{
+flex:1;
+padding:8px;
+}
+.btn-group{text-align:center;text-decoration: none;}
+
+.logo-container{
+margin-bottom:3px;
+text-align:center;
+}
+.logo-container img{
+max-width:155px;
+height:auto;
+border-radius:8px;
+}
+
+.assignment-info{
+background-color:#e6f0ff;
+padding:25px;
+margin:30px auto;
+max-width:750px;
+border-radius:10px;
+text-align:center;
+text-decoration: none;
+}
+.assignment-info h2{color:#005a9e}
+.assignment-info table{
+width:80%;
+margin:25px auto;
+border-collapse:collapse;
+}
+.assignment-info th,.assignment-info td{
+padding:12px;
+border:1px solid #aaa;
+text-align:left;
+}
+.assignment-info th{
+background-color:#005a9e;
+color:#fff;
+}
+h2{
+color:#005a9e;
+border-bottom:4px solid #005a9e;
+padding-bottom:10px;
+margin-top:40px;
+font-size:1.8em;
+}
+h3{
+color:#0077cc;
+margin-top:10px;
+margin-bottom:18px;
+font-size:1.3em;
+font-weight:normal;
+}
+footer{
+color:#1e2ede;
+margin-top:60px;
+font-size:15px;
+}
+@media(max-width:768px){
+.container,.assignment-info{
+padding:20px;
+margin:20px;
+}
+header h1{font-size:1.8em}
+.assignment-info table{width:100%}
+}
+@media(max-width:700px){
+.container,.rainbow-bg,.navbar{
+width:98%!important;
+flex-direction:column;
+}
+.form-box{
+width:80%!important;
+padding:1.5em 1.2em;
+}
+}
